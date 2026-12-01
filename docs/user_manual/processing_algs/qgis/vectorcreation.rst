@@ -1463,7 +1463,7 @@ Advanced parameters
      - ``SEED``
      - [numeric: integer]
 
-       Default: Not set
+       Default: 3
      - The seed to use for the random number generator.
    * - **Include polygon attributes**
      - ``INCLUDE_POLYGON_ATTRIBUTES``
@@ -1492,11 +1492,12 @@ Outputs
    * - **Number of features with empty or no geometry**
      - ``FEATURES_WITH_EMPTY_OR_NO_GEOMETRY``
      - [numeric: integer]
-     -
+     - The number of input features that do not have geometry assigned,
+       thus skipped by the execution.
    * - **Total number of points generated**
      - ``OUTPUT_POINTS``
      - [numeric: integer]
-     -
+     - Total number of points added.
    * - **Number of missed points**
      - ``POINTS_MISSED``
      - [numeric: integer]
@@ -1505,7 +1506,7 @@ Outputs
    * - **Number of features with missed points**
      - ``POLYGONS_WITH_MISSED_POINTS``
      - [numeric: integer]
-     - Not including features with empty or no geometry
+     - The number of input polygon features with no points on them.
 
 Python code
 ...........
