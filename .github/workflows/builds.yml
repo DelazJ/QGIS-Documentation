@@ -23,7 +23,7 @@ jobs:
     strategy:
       matrix:
         format: [html, pdf]
-        lang: [ko, ja, ta]
+        lang: [ko, ja]
 
     steps:
       - name: Harden Runner
